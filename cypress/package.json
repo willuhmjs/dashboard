@@ -67,6 +67,11 @@
     "publish-pkg": "./scripts/publish.sh --npm"
   },
   "resolutions": {
-    "@cypress/request": "4.0.1"
+    "@cypress/request": "4.0.1",
+    "node-forge": "^1.4.5",
+    "systeminformation": "^5.33.35",
+    "cross-spawn": "^7.1.2",
+    "launch-editor": "^2.14.2",
+    "**/@cypress/code-coverage/js-yaml": "^4.3.3"
   }
 }
